@@ -53,16 +53,18 @@
 
 ## 🚀 Featured projects
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [**Sentinel-Helmet**](https://github.com/BrylDG/Sentinel-Helmet) | Firmware for every hardware component of the Sentinel Helmet project | `C++` |
-| [**EnerGreen-Esp32-Firmware**](https://github.com/BrylDG/EnerGreen-Esp32-Firmware) | ESP32 firmware powering the EnerGreen project | `Python` `ESP32` |
-| [**firmware_engineering**](https://github.com/BrylDG/firmware_engineering) | My public firmware engineering learning journey | `C` |
-| [**BoundTo**](https://github.com/BrylDG/BoundTo) | Discovery app that recommends where to go next based on your mood, schedule and habits | `Flutter` `Dart` |
-| [**CCS-Sit-In-Monitoring-System**](https://github.com/BrylDG/CCS-Sit-In-Monitoring-System) | Lab sit-in monitoring system (with a React + Tailwind follow-up) | `PHP` |
-| [**Liborrow**](https://github.com/BrylDG/Liborrow) | Library borrowing management: books, borrowers and lending activity | `PHP` |
-| [**MiniQrOrderingSystem**](https://github.com/BrylDG/MiniQrOrderingSystem) | Simple QR-based restaurant ordering system | `JavaScript` |
-| [**Park-n-Go**](https://github.com/BrylDG/Park-n-Go) | Desktop parking management program | `C#` |
+<p align="center">
+  <a href="https://github.com/BrylDG/Sentinel-Helmet"><img src="https://github-readme-stats.vercel.app/api/pin/?username=BrylDG&repo=Sentinel-Helmet&theme=tokyonight&hide_border=true" alt="Sentinel-Helmet" /></a>
+  <a href="https://github.com/BrylDG/EnerGreen-Esp32-Firmware"><img src="https://github-readme-stats.vercel.app/api/pin/?username=BrylDG&repo=EnerGreen-Esp32-Firmware&theme=tokyonight&hide_border=true" alt="EnerGreen-Esp32-Firmware" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/BrylDG/firmware_engineering"><img src="https://github-readme-stats.vercel.app/api/pin/?username=BrylDG&repo=firmware_engineering&theme=tokyonight&hide_border=true" alt="firmware_engineering" /></a>
+  <a href="https://github.com/BrylDG/BoundTo"><img src="https://github-readme-stats.vercel.app/api/pin/?username=BrylDG&repo=BoundTo&theme=tokyonight&hide_border=true" alt="BoundTo" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/BrylDG/CCS-Sit-In-Monitoring-System"><img src="https://github-readme-stats.vercel.app/api/pin/?username=BrylDG&repo=CCS-Sit-In-Monitoring-System&theme=tokyonight&hide_border=true" alt="CCS-Sit-In-Monitoring-System" /></a>
+  <a href="https://github.com/BrylDG/MiniQrOrderingSystem"><img src="https://github-readme-stats.vercel.app/api/pin/?username=BrylDG&repo=MiniQrOrderingSystem&theme=tokyonight&hide_border=true" alt="MiniQrOrderingSystem" /></a>
+</p>
 
 ## 📊 GitHub stats
 
@@ -73,6 +75,19 @@
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=BrylDG&theme=tokyonight&hide_border=true" alt="Contribution streak" />
+</p>
+
+## 📈 Contribution activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=BrylDG&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BrylDG/BrylDG/output/github-contribution-grid-snake-dark.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/BrylDG/BrylDG/output/github-contribution-grid-snake.svg" />
+  </picture>
 </p>
 
 ## 🤝 Let's connect
